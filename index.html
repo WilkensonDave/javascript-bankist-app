@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="index.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav class="head-content">
+            <p class="welcome-message">Hi there, Welcome to the App!</p>
+            <img src="logo.jpg" alt="logo image" class="img">
+
+            <form method="post">
+                <input type="text" id="initial-user"
+                 class="initial-user" placeholder="User">
+                <input type="number" id="id-user"
+                class="id-user" placeholder="PIN">
+                <button class="fi-rr-arrow-right login-btn">&#8594;</button>
+            </form>
+        </nav>
+    </header>
+    
+    <div class="display-message">
+            <h1>Welcome to SP Bank</h1>
+            <p>The best place to save your money and prepare your future.</p>
+    </div>
+    
+    <div class="main__container">
+        <div class="balance__user__total">
+            <div class="balance__date">
+                <h2>Current balance</h2>
+                <p class="balance__date">
+                As of <span class="date">10/19/2025</span></p>
+            </div>
+            <div class="total__balance">
+                <h2 id="balance">85522 $</h2>
+            </div>
+        </div>
+
+        <div class="all__movements">
+            <div class="movement_row">
+                <div class="movement__type movement_type__deposit">2 Deposits</div>
+                <div class="movement__date">3 days ago</div>
+                <div class="movement_value">5000$</div>
+            </div>
+            
+            <div class="movement_row">
+                <div class="movement__type movement_type__withdrawal"> 2 withdrawals</div>
+                <div class="movement__date">10/19/2025</div>
+                <div class="movement__value">-800$</div>
+            </div>
+        </div> 
+
+        <div class="transfer__money">
+            <h2>Transfer Money</h2>
+            <div class="inner__transfer">
+                <form method="post">
+                    <div>
+                        <label for="transfer___initial">Tranfer to</label>
+                        <input type="text" class="user__transfer_initial" id="transfer___initial">
+                    </div>
+                    
+                    <div>
+                        <label for="amount__to__transfer">Amount</label>
+                        <input type="number" class="amount__to__transfer" id="amount__to__transfer">
+                    </div>
+
+                    <button class="transfer__btn btn" type="submit">&#8594;</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="request__loan">
+            <h2>Request Loan</h2>
+            <form method="post">
+                <label for="loan___amount_request">Amount</label>
+                <input type="number" class="loan___amount_request" id="loan___amount_request">
+                <button type="submit" class="loan__btn btn">&#8594;</button>
+            </form>
+        </div>
+
+        <div class="close__account">
+            <h2>Account Close</h2>
+            <form method="post">
+                <div>
+                    <label for="close__account__user__initial">User Inital</label>
+                    <input type="text" class="close__account__user__initial" id="close__account__user__initial">
+                </div>
+                
+                <div>
+                    <label for="close__account__user__id">User Id</label>
+                    <input type="number" class="close__account__user__id" id="close__account__user__id">
+                </div>
+                <button class="close_account_btn btn">&#8594;</button>
+            </form>
+        </div>
+
+        <div class="summary__timer">
+            <div class="summary">
+                <p class="summary__label">IN</p>
+                <p class="summary__value summary__value__in">0000$</p>
+                <p class="summary__label">OUT</p>
+                <p class="summary__value summary__value__out">0000$</p>
+                <p class="summary__label">INTEREST</p>
+                <p class="summary__value summary__value__interest">88845</p>
+                <button class="btn__sort btn">&downarrow; SORT</button>
+            </div>
+
+            <div class="time-controler">
+                <p class="logout">
+                    You will be logged out in <span class="logout-time">05:00</span>
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
